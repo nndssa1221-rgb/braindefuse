@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>BrainDefuse: Kuis Menolak Meledak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. HALAMAN PETUNJUK / MENU AWAL -->
+    <div class="menu-container" id="menuPage">
+        <h2>BrainDefuse 💣</h2>
+        <p class="subtitle">"Kuis Menolak Meledak: Pecahkan Teka-Teki, Potong Kabelnya!"</p>
+        
+        <div class="instruction-box">
+            <h3>📜 PETUNJUK BERMAIN:</h3>
+            <ul>
+                <li>Bom waktu digital akan meledak jika kamu overthink!</li>
+                <li>Selesaikan <b>10 Misi Penyelamatan Kode</b> sebelum waktu habis.</li>
+                <li>Pecahkan teka-teki materi sekolah pada layar dengan teliti.</li>
+                <li><b>Ketuk pada kabel yang benar</b> untuk memotongnya!</li>
+                <li>Hati-hati! Salah potong kabel atau waktu habis... <b>BOOM! 💥</b></li>
+            </ul>
+        </div>
+
+        <button onclick="startGame()" class="btn-start">MULAI</button>
+        <div class="footer">by Nanda Salsabila</div>
+    </div>
+
+    <!-- 2. HALAMAN UTAMA GAME -->
+    <div class="game-container hidden" id="gamePage">
+        <div class="timer-box">SISA WAKTU: <span id="timerText">15</span>s</div>
+        
+        <div class="bomb-box" id="bombBox">
+            <div class="bomb-screen">
+                <p class="question-text" id="questionText">Memuat dekripsi kode...</p>
+            </div>
+            
+            <div class="wires-container" id="wiresContainer"></div>
+        </div>
+        
+        <div class="score-box">Misi Berhasil: <span id="scoreText">0</span> / 10</div>
+        <button onclick="resetGame()" class="btn-reset hidden" id="btnReset">Main Lagi</button>
+        <div class="footer">by Nanda Salsabila</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
